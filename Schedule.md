@@ -8,4 +8,4 @@
 18 | presentation | *time* | | *time* | | |
 19 | presentation | *time* | | final presentation | | |
 
-*Meetings to gather the individual work*
+>*Meetings to gather the individual work*
