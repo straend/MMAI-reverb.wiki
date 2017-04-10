@@ -4,9 +4,9 @@
   | --- | --- | --- | --- | --- | --- | --- | --- |
 14 | | *7pm-9pm* | | *6pm-10pm* | *3pm-5pm* | | 
 15 | `presentation` | *5pm-7pm* | | *12pm-2pm* | | |  
-16 | `presentation` | *5pm-7pm* | | *12pm-2pm* | | |
+16 | ```free(presentation);``` | *5pm-7pm* | | ```calloc(presentation, 1); ``` <br>*12pm-2pm* | | |
 17 | `presentation` | *5pm-7pm* | | *12pm-2pm* | | |
-18 | `presentation` | *5pm-7pm* | | *12pm-2pm* | | |
+18 | `holiday` | *5pm-7pm* | | `presentation` <br> *12pm-2pm* | | |
 19 | `presentation` | *5pm-7pm* | | `final presentation` | | |
 
 >*Meetings to gather the individual work*
@@ -15,9 +15,9 @@
   | --- | --- | --- | --- | --- | --- | --- | --- |
 14 | | >*Research* | | >*Research* >*Interface description* >*Base algorithm* | >*Organisation*| |
 15 | >*Make Travis upload release* `presentation` | >*Play processed audio* >*Read audio file* >*Shroeder implementation* | | >*Make Travis build* >*Total Moorer implementation* | | |   
-16 | `presentation` | >*Implement control parameters in algorithm* | | >*Add CLI with control parameters* >*Algorithm improvements* | | |
+16 | `free(presentation);` | >*Implement control parameters in algorithm* | | `calloc(presentation, 1);` <br> *Add CLI with control parameters* >*Algorithm improvements* | | |
 17 | `presentation` | >*Play audiofile* >*Save processed audio to file* | | >*Make algorithm real-time* >*Trigger playback by UI* | | |
-18 | `presentation` | *Finalisation of the project* | | *Preparation of the presentation* | | |
+18 | `holiday` | *Finalisation of the project* | | `presentation` <br> *Preparation of the presentation* | | |
 19 | `presentation` | | *Submit project online? 10.5.2017* | `final presentation` | | |
 
 >*Schedule of tasks*
